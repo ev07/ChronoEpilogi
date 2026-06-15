@@ -1,6 +1,13 @@
 # ChronoEpilogi: Scalable time-series variables Selection with Multiple Solutions
 
-Codebase for the under-review paper of the same name.
+Codebase for the experiments of the paper *ChronoEpilogi: Scalable Time Series Selection with Multiple Solutions*, NeurIPS, 2024, https://doi.org/10.52202/079017-4267
+
+This repository is not maintained, and corresponds to the state of ChronoEpilogi at the time of publication. 
+
+Instead, we provide an upgraded version of ChronoEpilogi as a pip installable package: https://github.com/ev07/minimal_chronoepilogi
+
+The documentation for this package is available here: https://ev07.github.io/minimal_chronoepilogi/
+
 
 ## Abstract
 
